@@ -54,3 +54,4 @@ Monday May 11, 6:00 - 8:00
 - W3C WoT alignment
 - Content building, FAQ, one-page explainers, white paper
 - Review language evolution
+- Github issues resolution
