@@ -13,6 +13,7 @@ Tuesday, May 5, 6:00 - 8:00
 - Schema evolution and versions (50)
 - Namespaces and repositories (50)
 
+
 **Session 2** 
 Wednesday, May 6, 12:00 - 14:00
 
@@ -20,22 +21,26 @@ Language Features for 1.0
 - schemas
 - document
 
+
 **Session 3**
 Thursday, May 7, 6:00 - 8:00
 
 - FAQ and related materials
 - Build content for public documentation
 
+
 **Session 4**
 Thursday, May 7, 12:00 - 14:00
 
 - SDF Internet Draft - outline and content
 
+
 **Session 5**
 Friday, May 8, 6:00 - 8:00
 
 - Business topics
-= Public statements
+- Public statements
+
 
 **Session 6**
 Monday May 11, 6:00 - 8:00
