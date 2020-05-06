@@ -25,14 +25,13 @@ Language Features for 1.0
 **Session 3**
 Thursday, May 7, 6:00 - 8:00
 
-- FAQ and related materials
-- Build content for public documentation
+-Cancelled
 
 
 **Session 4**
 Thursday, May 7, 12:00 - 14:00
 
-- SDF Internet Draft - outline and content
+- Continue technical discussion from Session 2
 
 
 **Session 5**
@@ -40,6 +39,8 @@ Friday, May 8, 6:00 - 8:00
 
 - Business topics
 - Public statements
+- FAQ contents
+- Other materials, one-page explainers. white papers
 
 
 **Session 6**
