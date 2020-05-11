@@ -44,10 +44,11 @@ Friday, May 8, 6:00 - 8:00
 
 
 **Session 6**
-Monday May 11, 6:00 - 8:00
+Monday May 11, 11:00 - 13:00
 
-- Open
-
+- Topics from May 8th, review public facing plan
+- SDF I-D review
+- Language feature review
 
 
 ## Topic bin
