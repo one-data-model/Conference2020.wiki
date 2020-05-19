@@ -50,6 +50,18 @@ Monday May 11, 11:00 - 13:00
 - SDF I-D review
 - Language feature review
 
+**Session 9**
+Tuesday, May 19th 10:00 - 13:00 Pacific time (combining availability from both time slots)
+https://iotliaison.org/wg/onedm/calendar/event/51/2020-05-19
+- 1st part, technical topics, review the draft IETF document at https://github.com/cabo/sdf/pull/1 with namespace description, discussion and resolution
+
+- 2nd part, non-technical topics, continued discussion from last week, planning
+
+**Session 10**
+Wednesday, May 20th, 11:00 - 13:00 Pacific Ttme
+https://iotliaison.org/wg/onedm/calendar/event/52/2020-05-20
+- technical topics, design review of the architectural/canonical and validation/alt schema schemas
+
 
 ## Topic bin
 - Semantic Proxy WISHI hackathon project working session
