@@ -50,6 +50,14 @@ Monday May 11, 11:00 - 13:00
 - SDF I-D review
 - Language feature review
 
+**Session 7**
+Wednesday, May 13, 11:00 - 13:00
+
+
+**SESSION 8**
+Thursday, May 14, 6:00 - 8:00
+
+
 **Session 9**
 Tuesday, May 19th 10:00 - 13:00 Pacific time (combining availability from both time slots)
 https://iotliaison.org/wg/onedm/calendar/event/51/2020-05-19
