@@ -54,7 +54,7 @@ Monday May 11, 11:00 - 13:00
 Wednesday, May 13, 11:00 - 13:00
 
 
-**SESSION 8**
+**Session 8**
 Thursday, May 14, 6:00 - 8:00
 
 
