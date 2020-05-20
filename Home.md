@@ -63,12 +63,12 @@ Tuesday, May 19th 10:00 - 13:00 Pacific time (combining availability from both t
 https://iotliaison.org/wg/onedm/calendar/event/51/2020-05-19
 - 1st part, technical topics, review the draft IETF document at https://github.com/cabo/sdf/pull/1 with namespace description, discussion and resolution
 
-- 2nd part, non-technical topics, continued discussion from last week, planning
+- 2nd part, design review of the architectural/canonical and validation/alt sxntax schemas
 
 **Session 10**
 Wednesday, May 20th, 11:00 - 13:00 Pacific Ttme
 https://iotliaison.org/wg/onedm/calendar/event/52/2020-05-20
-- technical topics, design review of the architectural/canonical and validation/alt schema schemas
+- technical topics, review of diverse SDF examples including odmEvent, odmAction, odmThing, and reusable  odmData
 
 
 ## Topic bin
